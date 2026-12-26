@@ -256,4 +256,4 @@ Code derived from it is listed in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.m
 
 ## License
 
-[MIT](LICENSE)
+[MITNC-1.0](LICENSE)

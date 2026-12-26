@@ -1,6 +1,6 @@
 # MacToys product B-roll — production brief
 
-MacToys is an open-source, native macOS 26 port of Microsoft PowerToys 0.102: 31 utilities in one
+MacToys is a source-available, native macOS 26 port of Microsoft PowerToys 0.102: 31 utilities in one
 menu-bar app (Swift/SwiftUI), localized into 11 languages, with a `mactoys` command-line tool. It is
 about to be published on GitHub. Build the launch film: a polished, fast, Apple-keynote-grade product
 B-roll that shows what MacToys does, made entirely in Remotion + React + TypeScript in this folder
@@ -84,9 +84,9 @@ when a language folder is missing something. Never show the `eo` pseudo-language
    `mactoys paste json data.csv` (output: a JSON array of two objects `{"name": "Ada", "role":
    "Engineer"}`, `{"name": "Lin", "role": "Designer"}`), `mactoys zones` (prints "Priority Grid on
    Built-in Retina Display" and an ASCII picture of the zones). Monospaced, macOS Terminal look.
-8. **End card (≈ 5 s)** — app icon, "MacToys", "Free and open source · macOS 26", the repository URL
+8. **End card (≈ 5 s)** — app icon, "MacToys", "Free and source-available · macOS 26", the repository URL
    from `src/config.ts` (`REPO_URL`, currently `github.com/Last-emo-boy/mactoys` — a placeholder the
-   owner may change), "MIT License".
+   owner may change), "MITNC-1.0".
 
 ## Craft bar
 

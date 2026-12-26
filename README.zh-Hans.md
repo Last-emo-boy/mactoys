@@ -164,4 +164,4 @@ scripts/bundle.sh    # 生成 build/MacToys.app（CONFIG=release 为优化构建
 
 ## 许可证
 
-[MIT](LICENSE)
+[MITNC-1.0](LICENSE)
